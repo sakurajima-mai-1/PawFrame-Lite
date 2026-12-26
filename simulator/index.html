@@ -1,0 +1,208 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>PawFrame · 回忆胶片</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4eff3;color:#36283e;font:14px/1.5 system-ui,"Microsoft YaHei",sans-serif;--wine:#963655;--pale:#f5eff3}main{max-width:1180px;margin:auto;padding:24px 28px}header,.row,footer{display:flex;align-items:center;gap:12px;justify-content:space-between}header{margin-bottom:21px}h1,h2,p{margin:0}h1,h2{font-family:"Songti SC",SimSun,serif}h1{font-size:26px}h2{font-size:18px}small,footer{font-size:12px;color:#756879}button,input,textarea{font:inherit;color:inherit}button,.pick{cursor:pointer;background:none;border:0;color:var(--wine);padding:5px}button:hover,.pick:hover{filter:brightness(.93);text-decoration:underline}button:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid #ce7998}input,textarea{border:0;background:var(--pale);border-radius:11px;padding:8px;min-width:0;width:100%}textarea{resize:vertical;display:block}#who{display:flex;align-items:center;gap:14px}#avatar{width:57px;height:57px;background:white;border:3px solid white;border-radius:50%;box-shadow:0 5px 17px #3b20342a}header label{white-space:nowrap;display:flex;align-items:center;gap:9px;padding:6px 8px 6px 17px;background:white;border-radius:40px}#name{width:105px;font-weight:bold;border-radius:30px;padding-left:15px}
+.layout{display:grid;grid-template-columns:1.04fr 1fr;gap:21px}aside{display:flex;flex-direction:column;gap:18px;min-width:0}section{background:white;border-radius:26px;padding:21px 23px;box-shadow:0 9px 26px #3920390a}article{background:radial-gradient(ellipse at 50% 35%,#754b72,#39283f 75%);color:#ffedf4;border-radius:30px;text-align:center;padding:20px 10px;display:flex;flex-direction:column;justify-content:center;align-items:center;box-shadow:0 17px 36px #3920392c}article small{color:#e2cde0}#case{position:relative;width:min(88%,385px);border-radius:52px;padding:22px 24px 15px;background:linear-gradient(140deg,#fff9f7,#f9e0e3);box-shadow:inset 0 -7px 15px #d9a7b566,0 14px 24px #13071f50;z-index:0;margin:38px auto 20px}.ears{position:absolute;top:-26px;left:8%;width:84%;height:30px;display:flex;justify-content:space-between;z-index:-1}.ears i{width:24%;height:100%;background:linear-gradient(#e2b9c1,#fff2f1);border-radius:80px 80px 0 0}#display{width:100%;display:block;aspect-ratio:1;border:10px solid #241925;border-radius:26px;image-rendering:pixelated;background:#fffaf5;cursor:pointer;box-shadow:inset 0 4px 6px #0002}.keys{display:flex;justify-content:space-between;margin-top:15px;user-select:none;touch-action:none}.keys button{color:#4a314b;font-size:12px;padding:0;touch-action:none;-webkit-touch-callout:none}.keys span{display:grid;place-items:center;border-radius:50%;background:#fff;box-shadow:0 5px 12px #5e2f422d;width:clamp(32px,4.1vw,43px);aspect-ratio:1;font:21px system-ui;margin:auto auto 5px}.keys button:nth-child(3) span,.primary{background:var(--wine);color:white}.keys button.down span{transform:translateY(3px);box-shadow:none}#status{margin-bottom:8px}.tools{display:flex;gap:10px;margin-top:10px;flex-wrap:wrap;justify-content:center}.tools button{color:#fff4fa;border:1px solid #ffffff45;border-radius:20px;padding:5px 12px;font-size:13px}#strip{position:relative;display:flex;gap:11px;overflow-x:auto;padding:9px 4px 12px;margin:5px 0;scrollbar-width:thin}.tile,.pick{flex:0 0 98px;border-radius:10px;padding:7px;box-shadow:0 4px 12px #30152b16;display:grid;gap:4px;text-align:center;font-size:12px;color:#3f3041;place-content:center;border:1.5px solid transparent}.tile img{width:82px;height:82px;object-fit:cover;border-radius:5px}.tile.current{border-color:var(--wine)}.pick{background:#fcf6f9;color:var(--wine);border:1px dashed #ad617e;box-shadow:none;min-height:118px}.pick b{font:28px system-ui}.seg{display:flex;background:var(--pale);border-radius:32px;padding:4px;flex:1}.seg button{flex:1;color:#493b49;font-size:13px;border-radius:25px;padding:7px 2px}.seg .on{background:white;color:var(--wine);box-shadow:0 4px 10px #3d162322;font-weight:bold}.setting{display:flex;align-items:center;gap:6px;margin:13px 0}.setting>strong{width:25%;font-size:13px}input[type=range]{flex:1;accent-color:var(--wine);padding:0}.primary{border-radius:40px;font-weight:bold;width:100%;padding:12px;box-shadow:0 5px 13px #96365538}#edit label{font-size:13px;display:block;margin-top:9px}#edit input,#edit textarea{margin-top:4px}#edit .row{flex-wrap:wrap}#edit .row button{font-size:13px}footer{margin:19px 0 0;flex-wrap:wrap}#note{color:var(--wine)}#strip .tile{position:relative}.tile em{position:absolute;top:6px;right:6px;background:white;border-radius:30px;padding:0 5px;color:var(--wine)}@media(max-width:850px){main{max-width:600px;padding:15px}.layout{grid-template-columns:minmax(0,1fr)}h1{font-size:19px}header{gap:4px}#avatar{width:40px;height:40px}#who{gap:7px}#name{width:73px}header label{font-size:12px;padding:4px 5px 4px 10px}section{padding:18px 14px}article{padding:16px 4px}#case{padding:17px;border-radius:38px}.keys span{width:36px}.seg button{font-size:12px}#display{border-width:8px}footer{justify-content:center}}
+</style>
+<main><header><div id="who"><img id="avatar" alt=""><div><h1 id="title"></h1><small id="summary"></small></div></div><label>它叫<input id="name" maxlength="8" value="豆豆"></label></header>
+<div class="layout"><article><div id="case"><div class="ears"><i></i><i></i></div><canvas id="display" width="128" height="128" aria-label="相册屏幕，点按翻面"></canvas>
+<div class="keys"><button><span>‹</span>上一张</button><button><span>›</span>下一张</button><button><span>▷</span>轮播</button><button><span>☼</span>亮度</button><button><span>♡</span>收藏</button></div></div>
+<p id="status" aria-live="polite"></p><small>128 × 128 放大预览　·　键盘 1–5 或 ← →</small>
+<div class="tools"><button id="boot">重播开机</button><button id="cover">卡通封面</button><button id="flip">翻看故事</button></div>
+</article><aside>
+<section><div class="row"><h2>回忆胶片</h2><button id="reset">恢复示例</button></div><div id="strip"></div><input hidden multiple type="file" id="files" accept="image/*">
+<small id="note">照片仅在本页处理。刷新前可保存离线相册。</small></section>
+<section id="edit"><div class="row"><h2>相纸背面</h2><button id="sort">按拍摄时间排列 ↑</button></div>
+<label>拍摄时间　<small id="source"></small><input type="datetime-local" id="when"></label>
+<label>给这张照片写句话　<small id="length"></small><textarea rows="2" id="story" placeholder="把那一天的小事记在这里…" maxlength="60"></textarea></label>
+<div class="row"><button id="read">查看背面</button><button id="remove">移除此张</button></div></section>
+<section><h2>装扮相框</h2>
+<div class="setting"><strong>照片构图</strong><div class="seg" id="fit"><button>完整显示</button><button>居中裁切</button></div></div>
+<div class="setting"><strong>轮播节奏</strong><div class="seg" id="speed"><button>5 秒</button><button>15 秒</button><button>30 秒</button><button>60 秒</button><button>5 分</button></div></div>
+<div class="setting"><strong>背光模拟</strong><input id="light" type="range" min="0" max="4" value="2"><small id="pct"></small></div>
+<button class="primary" id="play">开始放映</button></section>
+</aside></div>
+<footer><span>长按 1 / 2 连翻，3 变速，4 熄屏，5 导入　·　双击 3 翻面，任意键唤醒</span><button id="save">↓ 保存为离线相册 HTML</button></footer></main>
+<script type="application/json" id="saved">null</script>
+<script>
+const $=s=>document.querySelector(s),el=id=>document.getElementById(id);
+const screenCanvas=el('display'),ctx=screenCanvas.getContext('2d'),keys=[...document.querySelectorAll('.keys button')];
+const wine='#963655',paper='#fffaf5',ink='#36283e',speeds=[5,15,30,60,300],levels=[5,10,25,50,100];
+function canvas(w=128,h=w){let t=document.createElement('canvas');t.width=w;t.height=h;return t}
+function art(i){
+ const c=canvas(320),x=c.getContext('2d'),night=i===2;
+ function oval(a,b,r,s,color){x.fillStyle=color;x.beginPath();x.ellipse(a,b,r,s,0,0,Math.PI*2);x.fill()}
+ function box(a,b,w,h,v){x.fillStyle=v;x.fillRect(a,b,w,h)}
+ const sky=x.createLinearGradient(0,0,0,320);sky.addColorStop(0,['#acd9ea','#f6cdbf','#37325c','#ffd7c3'][i]);sky.addColorStop(1,['#ffecd2','#fff4ef','#655383','#fff4e8'][i]);box(0,0,320,320,sky);
+ if(i===0){oval(275,66,27,27,'#fff3ca');oval(50,292,250,85,'#b6ce9e');oval(260,330,340,85,'#8db484');box(31,248,5,54,'#508558');for(let a=0;a<6;a++)oval(34+15*Math.cos(a*1.047),243+15*Math.sin(a*1.047),11,11,'#ec839b');oval(34,243,10,10,'#ffdd79');oval(281,275,26,26,'#d7df56');x.strokeStyle='white';x.lineWidth=4;for(let a of [246,316]){x.beginPath();x.arc(a,275,28,0,7);x.stroke()}}
+ if(night){for(let a=0;a<26;a++)oval((a*171)%320,(a*83)%160,2,2,'#fff4cf');oval(251,60,31,31,'#fff2bd');oval(265,50,29,29,'#413a63');oval(160,257,153,51,'#c47396');oval(160,244,152,45,'#edb2c6')}
+ x.translate(160,night?207:147);if(i===1||i===3){x.scale(1.36,1.36);x.translate(0,5)}
+ const f='#df9651',w='#fff5e4',d='#3c2524';if(!night){oval(0,139,80,8,'#58282528');oval(58,97,40,23,f);oval(68,80,32,30,f);oval(70,70,17,19,w);oval(0,94,57,51,f);oval(0,99,34,49,w);for(let s of [-1,1])oval(s*31,138,20,10,w)}else{oval(26,0,93,51,f);oval(61,21,54,32,w);x.translate(-51,-6);x.scale(.87,.87)}
+ for(let s of [-1,1]){x.save();x.scale(s,1);x.fillStyle='#c47a3d';x.beginPath();x.moveTo(15,-45);x.quadraticCurveTo(61,-135,53,-18);x.fill();x.fillStyle='#f8bca2';x.beginPath();x.moveTo(25,-43);x.quadraticCurveTo(52,-104,46,-26);x.fill();x.restore()}
+ oval(0,0,65,60,f);oval(0,25,42,36,w);oval(0,10,20,34,w);
+ for(let s of [-1,1]){oval(s*40,23,9,6,'#f4b59e');if(i===1||night){x.strokeStyle=d;x.lineWidth=5;x.beginPath();x.arc(s*26,night?-5:2,8,night?0:Math.PI,night?Math.PI:2*Math.PI);x.stroke()}else{oval(s*26,-4,7,10,d);oval(s*26+2,-7,2.6,3,'white')}}
+ oval(0,17,10,7,d);if(!night)oval(0,39,7,10,'#e5768b');for(let s of [-1,1]){x.beginPath();x.lineWidth=3;x.strokeStyle=d;x.arc(s*8,26,8,0,Math.PI);x.stroke()}
+ if(i===1||i===3){box(-37,63,74,8,wine);oval(0,75,8,8,'#e8b542')}
+ return c.toDataURL()
+}
+
+const mascot=art(3);el('avatar').src=mascot;
+const demos=()=>['春日草地','乖乖坐好','午睡时间'].map((s,i)=>({src:art(i),date:['2018-04-08T09:21','2021-08-13T16:32','2026-05-10T13:05'][i],story:[s+'。那天的风很轻，你追着球跑了好久。',s+'。一听见饼干袋响，你就坐得特别端正。',s+'。你睡着的时候，爪子还在偷偷跑步。'][i],source:'示例时间',crop:true,demo:true}));
+let photos=[],pos=0,mode='front',speed=2,light=2,playing=false,animation=0,auto,bootTimer,toastTimer,toast='',single,epoch=0;
+const cur=()=>photos[pos],nameOf=()=>el('name').value.trim()||'小狗';
+const dog=new Image();dog.src=mascot;
+function date(p){return p.date?p.date.replace('T',' ').replaceAll('-','.'):'时间未知'}
+function text(x,t,a,b,size=10,color=ink,font='sans-serif'){x.fillStyle=color;x.font=size+'px '+font;x.fillText(t,a,b)}
+function paw(x,a,b){x.fillStyle=wine;for(const [u,v,w,h] of [[-4,-1,9,5],[-3,-3,7,7],[-6,-5,2,3],[-3,-8,2,4],[1,-8,2,4],[4,-5,2,3]])x.fillRect(a+u,b+v,w,h)}
+const glyphs={
+ '0':'6999996','1':'2622227','2':'691248f','3':'e11611e','4':'1359f11','5':'f88e11e','6':'688e996','7':'f112244','8':'6996996','9':'6997116',
+ '.':'0000004',':':'0040040','/':'1122448',' ':'0000000'
+};
+function digits(x,str,left,color){
+ x.fillStyle=color;
+ for(const ch of str){
+  const rows=glyphs[ch];
+  if(rows)for(let j=0;j<7;j++)for(let i=0;i<4;i++)if(parseInt(rows[j],16)&(8>>i))x.fillRect(left+i,114+j,1,1);
+  left+=ch===' '?6:5
+ }
+}
+
+function page(){
+ const c=canvas(),x=c.getContext('2d'),p=cur();x.fillStyle=paper;x.fillRect(0,0,128,128);
+ if(mode==='sleep'){x.fillStyle='black';x.fillRect(0,0,128,128)}
+ else if(mode==='boot'){
+ for(let i=0;i<step;i++)paw(x,34+i*20,i%2?47:56);
+ text(x,'PawFrame',30,86,14,wine,'monospace')
+ }else if(mode==='cover'||!p){
+ x.drawImage(dog,18,5,92,92);x.textAlign='center';text(x,nameOf(),64,110,12,wine);text(x,p?'PAWFRAME':'＋ 添加照片',64,123,8,ink,'monospace')
+ }else if(mode==='back'){
+ text(x,date(p),6,14,9,wine,'monospace');x.fillStyle='#e7cbd3';x.fillRect(6,19,116,1);
+ const chars=Array.from(p.story||'还没有写下故事。');
+ for(let j=0;j<6;j++)text(x,chars.slice(j*10,j*10+10).join(''),8,35+j*14,11);
+ paw(x,112,118);text(x,nameOf(),7,120,10,wine)
+ }else{
+ const img=p.img,s=(p.crop?Math.max:Math.min)(120/img.width,104/img.height),w=img.width*s,h=img.height*s;
+ x.save();x.beginPath();x.rect(4,4,120,104);x.clip();x.drawImage(img,(128-w)/2,56-h/2,w,h);x.restore();
+ if(p.date)digits(x,date(p),4,ink);else text(x,'时间未知',4,121,10,ink);const count=(pos+1)+'/'+photos.length;digits(x,count,125-5*count.length,'#6a5367');x.textAlign='right';
+ if(p.fav){x.fillStyle=paper;x.fillRect(108,6,14,14);text(x,'♥',120,17,12,wine)}
+ }
+ if(toast&&mode!=='sleep'){x.fillStyle=ink;x.fillRect(5,5,74,15);text(x,toast,9,16,10,paper)}
+ let im=x.getImageData(0,0,128,128),d=im.data;for(let i=0;i<d.length;i+=4){d[i]&=248;d[i+1]&=252;d[i+2]&=248}x.putImageData(im,0,0);return c
+}
+function draw(dir=0){
+ cancelAnimationFrame(animation);let next=page();
+ if(!dir){ctx.drawImage(next,0,0);return}
+ let prev=canvas();prev.getContext('2d').drawImage(screenCanvas,0,0);let start=performance.now();
+ function frame(now){let t=Math.min(1,(now-start)/260),a=dir*Math.round(128*(1-(1-t)**3));ctx.drawImage(prev,-a,0);ctx.drawImage(next,128*dir-a,0);if(t<1)animation=requestAnimationFrame(frame)}
+ animation=requestAnimationFrame(frame)
+}
+function info(){
+ el('title').textContent=nameOf()+'的小相馆';el('summary').textContent='收藏了 '+photos.length+' 个可爱瞬间';
+ el('status').textContent=({boot:'开机中',cover:'卡通封面',sleep:'屏幕已熄灭',back:'照片背面',front:playing?'自动放映中':'手动翻页中'})[mode]+'　·　背光 '+levels[light]+'%';
+ el('play').textContent=playing?'暂停放映':'开始放映';keys[2].firstChild.textContent=playing?'Ⅱ':'▷';keys[4].firstChild.textContent=cur()?.fav?'♥':'♡';
+ el('light').value=light;el('pct').textContent=levels[light]+'%';screenCanvas.style.filter='brightness('+[.4,.65,1,1.08,1.16][light]+')';
+ document.querySelectorAll('#speed button').forEach((b,i)=>b.classList.toggle('on',i===speed));
+ document.querySelectorAll('#fit button').forEach((b,i)=>b.classList.toggle('on',!!cur()&&i===+!!cur().crop));
+ el('read').textContent=el('flip').textContent=mode==='back'?'回到正面':'翻看故事';
+ el('cover').textContent=mode==='cover'?'进入相册':'卡通封面'
+}
+function strip(){
+ const box=el('strip'),scroll=box.scrollLeft;box.replaceChildren();
+ photos.forEach((p,i)=>{let b=document.createElement('button'),img=new Image();img.src=p.src;b.className='tile'+(i===pos?' current':'');b.append(img,p.date?p.date.slice(0,10).replaceAll('-','.'):'时间未知');if(p.fav){let heart=document.createElement('em');heart.textContent='♥';b.append(heart)}b.onclick=()=>select(i,Math.sign(i-pos));box.append(b)});
+ let add=document.createElement('button');add.className='pick';add.innerHTML='<b>＋</b>添加照片';add.onclick=choose;box.append(add);box.scrollLeft=scroll;
+ const b=box.children[pos];if(b&&(b.offsetLeft-box.offsetLeft<scroll||b.offsetLeft-box.offsetLeft+b.offsetWidth>scroll+box.clientWidth))box.scrollLeft=b.offsetLeft-box.offsetLeft-8
+}
+function sync(dir=0){
+ let p=cur();for(let k of ['when','story','read','remove','flip','play'])el(k).disabled=!p;
+ el('when').value=p?.date||'';el('source').textContent=p?.source||'可手动填写';el('story').value=p?.story||'';el('length').textContent=Array.from(p?.story||'').length+' / 60';
+ strip();info();draw(dir)
+}
+function cancel(){clearTimeout(bootTimer);clearTimeout(single);single=null;clearTimeout(toastTimer);toast=''}
+function stop(){playing=false;clearInterval(auto)}
+function select(i,dir=0,manual=true){cancel();if(manual)stop();pos=photos.length?(i+photos.length)%photos.length:0;mode=photos.length?'front':'cover';sync(dir)}
+function move(dir,manual=true){select(mode==='cover'&&dir>0?0:pos+dir,dir,manual)}
+function schedule(){clearInterval(auto);if(playing)auto=setInterval(()=>move(1,false),speeds[speed]*1000)}
+function play(){if(!cur())return;cancel();mode='front';playing=!playing;schedule();info();draw()}
+function flip(){if(!cur())return;cancel();stop();mode=mode==='back'?'front':'back';info();draw()}
+function cover(){cancel();stop();mode=mode==='cover'&&cur()?'front':'cover';info();draw()}
+function tip(t){clearTimeout(toastTimer);toast=t;info();draw();toastTimer=setTimeout(()=>{toast='';draw()},900)}
+let step=0;
+function boot(){
+ cancel();stop();pos=0;step=0;mode='boot';sync();
+ function tick(){if(++step<=4){draw();bootTimer=setTimeout(tick,240)}else{mode='cover';info();draw();if(cur())bootTimer=setTimeout(()=>select(0),1400)}}
+ tick()
+}
+function brightness(i){light=i;tip('亮度 '+levels[i]+'%')}
+function tempo(i){speed=i;schedule();tip(speeds[i]+' 秒 / 张')}
+function choose(){cancel();stop();if(mode==="boot")mode="front";info();draw();el('files').click()}
+function action(i,long){
+ if(mode==='sleep'){select(pos);return}
+ if(mode==='boot')select(pos);
+ if(i<2)return move(i?1:-1);
+ if(i===2){
+ if(long){clearTimeout(single);single=null;tempo((speed+1)%5)}
+ else if(single){flip()}else single=setTimeout(()=>{single=null;play()},260)
+ }else if(i===3){if(long){cancel();stop();mode='sleep';info();draw()}else brightness((light+1)%5)}
+ else if(long)choose();else if(cur()){cur().fav=!cur().fav;strip();tip(cur().fav?'已收藏':'取消收藏')}
+}
+let press=null;
+function begin(i){if(press)return;keys[i].classList.add('down');press={i,waking:mode==="sleep"};press.timer=setTimeout(()=>{press.long=true;if(press.waking)select(pos);else if(i!==4)action(i,true);if(i<2&&!press.waking)press.repeat=setInterval(()=>move(i?1:-1),310)},600)}
+function end(ok=true){if(!press)return;let p=press;press=null;clearTimeout(p.timer);clearInterval(p.repeat);keys[p.i].classList.remove('down');if(ok&&(!p.long||(p.i===4&&!p.waking)))action(p.i,!!p.long)}
+keys.forEach((b,i)=>{b.onpointerdown=e=>{b.setPointerCapture(e.pointerId);begin(i)};b.onpointerup=()=>end();b.onpointercancel=()=>end(false);b.oncontextmenu=e=>e.preventDefault();b.onclick=e=>{if(e.detail===0)action(i,false)}});
+const keyIndex=e=>['1','2','3','4','5','ArrowLeft','ArrowRight'].indexOf(e.key)%5;
+document.onkeydown=e=>{if(e.repeat||/INPUT|TEXTAREA/.test(e.target.tagName)||e.ctrlKey||e.metaKey)return;let i=keyIndex(e);if(i>=0){e.preventDefault();begin(i)}};
+document.onkeyup=e=>{if(press&&press.i===keyIndex(e))end()};window.onblur=()=>end(false);
+el('boot').onclick=boot;el('cover').onclick=cover;el('read').onclick=el('flip').onclick=screenCanvas.onclick=flip;el('play').onclick=play;
+el('name').oninput=()=>{info();draw()};el('light').oninput=e=>brightness(+e.target.value);
+el('when').oninput=e=>{if(!cur())return;cur().date=e.target.value.slice(0,16);cur().source='手动填写';el('source').textContent=cur().source;strip();draw()};
+el('story').oninput=e=>{if(!cur())return;cancel();stop();mode='back';cur().story=e.target.value.replace(/[\r\n]/g,' ');el('length').textContent=Array.from(cur().story).length+' / 60';info();draw()};
+for(let id of ['story','when'])el(id).onfocus=()=>{cancel();stop();info()};
+document.querySelectorAll('#speed button').forEach((b,i)=>b.onclick=()=>tempo(i));
+document.querySelectorAll('#fit button').forEach((b,i)=>b.onclick=()=>{if(cur()){cur().crop=!!i;select(pos)}});
+function order(){const p=cur();photos.sort((a,b)=>(a.date||'z').localeCompare(b.date||'z'));select(Math.max(0,photos.indexOf(p)))}
+el('sort').onclick=order;el('remove').onclick=()=>{if(confirm('从本页移除当前照片和故事？')){photos.splice(pos,1);select(Math.max(0,Math.min(pos,photos.length-1)))}};
+
+function exif(buf){
+ try{
+ const v=new DataView(buf);if(v.getUint16(0)!==0xffd8)return '';
+ for(let p=2;p+10<v.byteLength;){
+ const tag=v.getUint16(p),len=v.getUint16(p+2);if(tag===0xffda||len<2)break;
+ if(tag===0xffe1&&v.getUint32(p+4)===0x45786966){
+ const start=p+10,le=v.getUint16(start)===0x4949,u16=i=>v.getUint16(start+i,le),u32=i=>v.getUint32(start+i,le);
+ function field(i,id){for(let j=0;j<Math.min(u16(i),2048);j++){let a=i+2+j*12;if(u16(a)===id)return u32(a+8)}return 0}
+ let sub=field(u32(4),0x8769),a=sub&&field(sub,0x9003);if(!a)return '';
+ const raw=String.fromCharCode(...new Uint8Array(buf,start+a,19));
+ if(/^\d{4}:\d\d:\d\d \d\d:\d\d:\d\d$/.test(raw)){let date=raw.slice(0,10).replaceAll(':','-')+'T'+raw.slice(11,16);let t=document.createElement('input');t.type='datetime-local';t.value=date;return t.value}
+ }p+=2+len
+ }
+ }catch{}return ''
+}
+async function decode(p){const img=new Image();img.src=p.src;await img.decode();return {...p,img}}
+async function init(data){
+ const id=++epoch;stop();cancel();const list=await Promise.all((data?.photos||demos()).map(decode));if(id!==epoch)return;
+ photos=list;el('name').value=data?.name||'豆豆';speed=data?.speed??2;light=data?.light??2;await dog.decode();boot()
+}
+el('reset').onclick=()=>{if(photos.length&& !confirm('恢复示例会替换本页内容，已保存的文件不受影响。继续吗？'))return;init(null)};
+el('files').onchange=async e=>{
+ const list=[...e.target.files];e.target.value='';if(!list.length)return;const id=++epoch;
+ const onlyDemo=photos.every(p=>p.demo),room=30-(onlyDemo?0:photos.length),batch=[];
+ for(let f of list.slice(0,room)){let url=URL.createObjectURL(f);
+ try{
+ let p=await decode({src:url}),s=Math.min(1,512/Math.max(p.img.width,p.img.height)),c=canvas(Math.max(1,Math.round(s*p.img.width)),Math.max(1,Math.round(s*p.img.height)));c.getContext('2d').drawImage(p.img,0,0,c.width,c.height);
+ let date=exif(await f.slice(0,512*1024).arrayBuffer());
+ batch.push(await decode({src:c.toDataURL('image/jpeg',.9),date,source:date?'EXIF 原始拍摄时间':'未读到时间，可补填',story:'',crop:false}))
+ }catch{}finally{URL.revokeObjectURL(url)}
+ }
+ if(id!==epoch)return;
+ if(batch.length){if(onlyDemo)photos=[];photos.push(...batch);pos=photos.indexOf(batch[0]);order()}
+ el('note').textContent='已加入 '+batch.length+' 张，按拍摄时间排列。'+(list.length>batch.length?'部分超出 30 张或格式不支持。':'')+'刷新前记得保存。'
+};
+el('save').onclick=()=>{
+ const data={name:nameOf(),photos:photos.map(({img,...p})=>p),speed,light};
+ const root=document.documentElement.cloneNode(true);
+ root.querySelector('#saved').textContent=JSON.stringify(data).replaceAll('<','\\u003c');
+ root.querySelector('#strip').replaceChildren();root.querySelector('#avatar').removeAttribute('src');
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['<!doctype html>'+root.outerHTML],{type:'text/html;charset=utf-8'}));a.download=nameOf()+'-爪印相册.html';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000);
+ el('note').textContent='离线文件包含照片副本和故事，请妥善保管。'
+};
+init(JSON.parse(el('saved').textContent))
+</script></html>

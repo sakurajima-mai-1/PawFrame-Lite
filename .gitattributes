@@ -1,0 +1,3 @@
+* text=auto eol=lf
+*.png binary
+firmware/PawFrame/Demo.h linguist-generated=true
