@@ -1,6 +1,6 @@
 # PawFrame Lite
 
-[English](README_EN.md) · [接线与烧录](docs/hardware.md) · [浏览器模拟器](simulator/index.html)
+**[在线体验相册](https://sakurajima-mai-1.github.io/PawFrame-Lite/)** · [English](README_EN.md) · [接线与烧录](docs/hardware.md) · [模拟器源码](simulator/index.html)
 
 一个为狗狗生日做的桌面电子相册。用五个按键翻看照片，双击中间键，就能读到写在相纸背面的小故事。手机通过相册自己的 Wi-Fi 热点导入照片，平时只需要 USB 供电。
 
@@ -8,7 +8,7 @@
 
 ## 先试用
 
-下载仓库并解压，用浏览器打开 [simulator/index.html](simulator/index.html)。按左右方向键翻页，点击照片翻面。可以试着导入一张横图和一张竖图，比较完整显示与居中裁切。
+打开[在线模拟器](https://sakurajima-mai-1.github.io/PawFrame-Lite/)，按左右方向键翻页，点击照片翻面。手机上可以直接点屏幕下方的五个按键。想离线使用时，下载仓库并解压，用浏览器打开 `simulator/index.html`。
 
 模拟器在浏览器本地运行，与实物独立。刷新前请保存离线相册。保存的 HTML 含照片和文字，请放在仓库外。
 

@@ -1,6 +1,6 @@
 # PawFrame Lite
 
-[中文](README.md) · [Wiring and build](docs/hardware.md) · [Offline simulator](simulator/index.html)
+**[Try the live demo](https://sakurajima-mai-1.github.io/PawFrame-Lite/)** · [中文](README.md) · [Wiring and build](docs/hardware.md) · [Simulator source](simulator/index.html)
 
 A tiny five-button photo album built as a birthday present for a dog. Flip through pictures, double-tap the center button to read the story on the back, or start a slideshow. The ESP32 hosts its own photo manager and runs from USB power.
 
@@ -8,7 +8,9 @@ A tiny five-button photo album built as a birthday present for a dog. Flip throu
 
 ## Try it without hardware
 
-Download and extract the repository. Open `simulator/index.html` in a browser. Use the arrow keys to navigate, click a picture to flip it, and try fitting or cropping a portrait. The interface is in Chinese. The simulator runs locally and does not sync with the device. An exported HTML album includes personal pictures and text. Keep exports outside the repository.
+Open the [live simulator](https://sakurajima-mai-1.github.io/PawFrame-Lite/). Use the arrow keys or the buttons below the display to navigate. Tap a picture to read its story. For offline use, download and extract the repository and open `simulator/index.html` in a browser.
+
+The interface is in Chinese. Photos are processed in your browser and do not sync with the device. An exported HTML album includes personal pictures and text. Keep exports outside the repository.
 
 ## Build and use
 
