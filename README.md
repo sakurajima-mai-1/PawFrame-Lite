@@ -37,3 +37,7 @@
 - [Demo.h](firmware/PawFrame/Demo.h) 由示例插画生成。可选的 [demo.cjs](tools/demo.cjs) 使用 Node.js、Playwright 和 Chromium 在仓库根目录重新生成示例及截图。请勿用私人相册替换模拟器源文件。
 - 热点页面使用本地 HTTP，同一热点的连接者可以管理照片。分享屏幕截图前请遮住密码。
 - PT1.3 是个人原型的通用示例版。实物原型使用同款接线。示例版替换了图像、点阵字体和初始化代码，尚未单独做实机验收。
+
+## 许可证
+
+PawFrame Lite 采用 [MIT 许可证](LICENSE)。

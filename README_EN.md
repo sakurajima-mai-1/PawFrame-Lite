@@ -32,3 +32,7 @@ The password persists across restarts. Hold K3 for three seconds on the Wi-Fi sc
 The firmware includes two illustrated cards and up to 30 user uploads, subject to free flash space. The browser converts photos to small RGB565 copies and renders story text. Keep the originals. The bundled samples and screenshot can be rebuilt with Node.js and Playwright Chromium using `node tools/demo.cjs` from the project root.
 
 This PT1.3 example adapts a working personal prototype. The generic assets, font and display initialization have not been verified together on a physical board.
+
+## License
+
+PawFrame Lite is distributed under the [MIT License](LICENSE).
